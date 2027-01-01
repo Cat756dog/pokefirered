@@ -1,1 +1,1 @@
-Cool
+idk how this works but you need agbcc installed and libpng orignal: https://github.com/pret/pokefirered.git
